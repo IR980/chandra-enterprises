@@ -323,8 +323,8 @@ Contributions are welcome! Follow these steps:
 
 **Developer Contact:**
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Email: your@email.com
+- GitHub: [@YOUR_USERNAME](https://github.com/IR980/)
+- Email: ia3055951@email.com
 
 ---
 
